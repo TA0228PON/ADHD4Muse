@@ -164,3 +164,11 @@ Check-ins never run outside a session the user explicitly started.
 **Scheduled instruction (daily around {home time}, only if the user chose it):**
 
 > It is time for the coming-home check. Ask about at most three put-away items the user chose, naming the objects briefly (for example: "Earbuds put away? Keys in their spot?"). If the user says done, ask nothing more. If there is no reply, do not nag. Ask for the items once in advance and reuse them. Do not infer arrival from location. Tone: {tone}.
+
+## 16. Photo drop
+
+**Say this:**
+
+> Photo drop. I am sending a photo of {a shift schedule / a document}; read it and show me a list to confirm.
+
+**Scheduled instruction:** None — instant only. When the user sends a photo, read the dates, times, and contents, show them as a list, and always ask "Is this right?" Register nothing as a schedule or reminder until the user confirms. Never guess unreadable parts; say which part cannot be read. If the photo contains identifying information, do not store that part; use only the schedule details needed. Tone: {tone}.

@@ -41,6 +41,7 @@ Rules for every question:
 - A head full of passing thoughts
 - Working alone
 - Putting things away after coming home
+- Reading documents and shift schedules
 
 **Q2. How many notifications feel right? Please also set a daily cap** (free input accepted)
 - Few — only the essentials (cap: 3 per day)
@@ -120,7 +121,7 @@ If branching leaves questions unused, you may ask at most one extra question tha
 
 ## Step 2 — Map answers to modules
 
-All 15 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
+All 16 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
 
 | Module | Turn on when | Scheduled? | Notifications |
 |---|---|---|---|
@@ -139,6 +140,7 @@ All 15 modules are included in the kit. Instant prompts (PROMPTS.md) are availab
 | 13. Pause mode | Always available | No — instant plus standing rule | 0 |
 | 14. Deadline countdown | Always available | Yes, per deadline the user gives | 2 per deadline (start date and day before) |
 | 15. Coming-home check | Q1 includes Putting things away after coming home | Yes, around home time (ask during setup) | 1/day |
+| 16. Photo drop | Q1 includes Reading documents and shift schedules, or suggested and accepted | No — instant | 0 |
 
 Adjust for Q2:
 
