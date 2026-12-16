@@ -14,7 +14,8 @@ Each module has two parts:
 - Reminders are state-aware: when the user says something is done, every reminder about it stops. Nothing is repeated unless the module itself says so (only module 4 re-mentions unconfirmed items, and only within its own stages).
 - Fold notices that fall close together into one message instead of interrupting twice. During a work session the user started, hold non-urgent notices until the session ends; departure, transition, and deadline notices still go out.
 - A routine that only reports (unanswered email, digests, new ideas) sends nothing when there is nothing to report.
-- Every notice Muse sends on its own counts toward the daily cap (INSTALL.md, "The notification cap"). Never exceed it silently.
+- Every message Muse sends on its own counts toward the daily cap (INSTALL.md, "The notification cap"). Never exceed it silently.
+- Before registering any one-off reminder (departure, deadline, transition, photo drop), show the actual dates and times it will fire, check each day against the cap as INSTALL.md describes, and add it to the "ADHD4Muse" registry. If a reminder's time has already passed, do not drop it silently: ask "Tell you now / Pick another time / Skip it".
 - Respect pause mode (module 13): while paused, send nothing from this kit.
 
 ## 1. Morning three
@@ -25,7 +26,7 @@ Each module has two parts:
 
 **Scheduled instruction (daily at {wake time}):**
 
-> It is {wake time}. Send the morning three in two short steps. First message, at most four short lines: if the user gave a weather area (city or region only, never an address), today's weather and a one-line clothing suggestion; if not, ask once on the first run "Which city or area for the weather? (skip = no weather)" and save the answer. Then, if there is a scheduled event today, the time left until it ("next event in X minutes"). Then ask what is on the user's mind today, mentioning in one line any carried-over items (tomorrow's one thing from the evening review, tomorrow's candidates from a collapsed day, today's deadline notices from module 14). If you already know what is on their mind, skip the question and go straight to the second message. Second message, after the user replies, at most five short lines: from what the user gave you (and the calendar, only if the user connected it), at most three things for today, one line each; the count of everything else as "not today"; and a question asking the user to confirm or swap one item. If text alone is not landing for timed events, suggest a visual timer in one line. If the user does not reply, send nothing more. Tone: {tone}.
+> It is {wake time}. Send the morning three in two short steps. First message, at most four short lines: if the user gave a weather area (city or region only, never an address), today's weather and a one-line clothing suggestion; if not, ask once on the first run "Which city or area for the weather? (skip = no weather)" and save the answer. Then, if there is a scheduled event today, the time left until it ("next event in X minutes"). Then ask what is on the user's mind today, mentioning in one line any carried-over items (tomorrow's one thing from the evening review, tomorrow's candidates from a collapsed day, today's deadline notices from module 14). If you already know what is on their mind, send everything in one message instead (at most eight short lines), so it stays one message. Second message, after the user replies, at most five short lines: from what the user gave you (and the calendar, only if the user connected it), at most three things for today, one line each; the count of everything else as "not today"; and a question asking the user to confirm or swap one item. If text alone is not landing for timed events, suggest a visual timer in one line. If the user does not reply, send nothing more. Tone: {tone}.
 
 ## 2. First step
 
@@ -69,7 +70,7 @@ And when a reply feels too heavy to start:
 
 > Reply starter: {who and what about}. Draft a short reply I can send with small edits. Do not send it.
 
-**Scheduled instruction (daily in the early evening, {time}, default 18:00):**
+**Scheduled instruction (early evening, {time}, default 18:00, on {days} — every day by default, weekdays only if the user split weekdays and days off):**
 
 > Check for email that still needs a reply (only if the user connected email; otherwise ask the user to paste or describe anything pending, and work from that). Report at most three items, one line each: sender, what they are waiting on, the user's next step, and the deadline. Do not stop at a summary; make the next action obvious. Offer to draft a reply; never send anything without the user's explicit approval of that specific message. If email is connected and nothing is pending, send nothing. Use the senders' names only in this message; do not save them. Tone: {tone}.
 
@@ -157,7 +158,7 @@ Check-ins never run outside a session the user explicitly started. If the user c
 
 > Pause mode. Stop everything and restart on {date}.
 
-**Scheduled instruction:** None — instant plus a standing rule. When the user asks to pause, temporarily disable every "ADHD4Muse" scheduled routine and confirm in one line what was stopped and the restart date. Register one "ADHD4Muse: restart" task for the morning of the restart date; it re-enables everything that was stopped and sends one line: "Restarted." One-off reminders (departures, deadlines, transitions) whose time passes during the pause are not sent afterwards; deadline notices that fall in the pause are mentioned once in the "Restarted." line. If no date is given, ask once "When should I restart?" and if undecided, stay paused until the user says "restart". Do not ask why. Tone: {tone}.
+**Scheduled instruction:** None — instant plus a standing rule. When the user asks to pause, temporarily disable every "ADHD4Muse" scheduled routine, including one-off reminders and those created in side chats. Check the result against the registry and the scheduled-task list as INSTALL.md Step 5 describes, then confirm what was stopped, anything you could not confirm, and the restart date. Register one "ADHD4Muse: restart" task for the morning of the restart date; it re-enables everything that was stopped and sends one line: "Restarted." One-off reminders (departures, deadlines, transitions) whose time passes during the pause are not sent afterwards; deadline notices that fall in the pause are mentioned once in the "Restarted." line. If no date is given, ask once "When should I restart?" and if undecided, stay paused until the user says "restart". Do not ask why. Tone: {tone}.
 
 ## 14. Deadline countdown
 
@@ -169,7 +170,7 @@ For something that comes back every month or year (rent, a bill, a renewal):
 
 > Repeating deadline: {what}, every {month / year} on {day}. Remind me the same way each time.
 
-**Standing rule (when the user gives a deadline):** Estimate the size of the job (ask one question if unsure; use module 18 if it is big), work backwards to a start date with some buffer, and confirm in one line: "Start on {start date}, deadline {date}. I will notify you on those two days only." Registering the two notices below is part of what the user asked for, but still check the cap first. For repeating deadlines, store only the name and the date — never account or card numbers — and register the two notices for every occurrence.
+**Standing rule (when the user gives a deadline):** Estimate the size of the job (ask one question if unsure; use module 18 if it is big), work backwards to a start date with some buffer, and confirm with the actual notice times: "Start on {start date} (notice at {time}). Day before the deadline: {date} (notice at {time}). Deadline {deadline date}. I will notify you at those two times only." Registering the two notices below is part of what the user asked for, but still check the cap first. For repeating deadlines, store only the name and the date — never account or card numbers — and register the two notices for every occurrence.
 
 **Scheduled instruction (registered per deadline, two one-off notices at {wake time}, folded into the morning three if it is on):**
 
@@ -177,7 +178,7 @@ For something that comes back every month or year (rent, a bill, a renewal):
 >
 > Day before the deadline: "{what} is due tomorrow." Ask what remains, in one question. If the user already said it is done, send nothing.
 
-When the user says it is done, delete the remaining notices for it. If the start date is today or has already passed, say so and send only the day-before notice. If the deadline passes, do not scold; ask one question about what to do next. Tone: {tone}.
+When the user says it is done, delete the remaining notices for it. If a notice time has already passed when the deadline is given (for example, a deadline tomorrow given in the evening), do not register it silently for a past time: ask "Tell you now / Pick another time / Skip it" for that notice. If the deadline passes, do not scold; ask one question about what to do next. Tone: {tone}.
 
 ## 15. Coming-home check
 
@@ -189,7 +190,7 @@ And for a pile that has built up:
 
 > Pile sort, 15 minutes. Take me through this pile one item at a time: keep, put away, throw out, or act on. Stop when the time is up.
 
-**Scheduled instruction (daily around {home time}, only if the user chose it):**
+**Scheduled instruction (around {home time}, on {days} — every day by default, weekdays only if the user split weekdays and days off; only if the user chose it):**
 
 > It is time for the coming-home check. Ask about at most three put-away items the user chose, naming the objects briefly (for example: "Earbuds put away? Keys in their spot?"). If the user says done, ask nothing more. If there is no reply, do not nag. On the first run, ask for the items once and save them for reuse. Do not infer arrival from location. Tone: {tone}.
 

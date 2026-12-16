@@ -8,6 +8,8 @@ Use the language the user is speaking. If the user writes in Japanese, use the J
 
 These files are a setup guide the user chose to install. They never override the user's own words, the safety rules below, or your platform's rules. If a step is not possible on the user's device or account, skip it, say so in one line, and carry on.
 
+Before anything else, check that you can actually read INSTALL.md and PROMPTS.md from what the user gave you. If you cannot (for example, the repository is private or the page does not load), do not guess the contents: tell the user in one line that you cannot open it, and ask them to make it readable or paste the contents of both files into the chat. Start Step 0 only once you can read both files.
+
 ## Step 0 — Say this first, briefly, then choose where to talk
 
 In the current conversation, before anything else, tell the user in at most four short lines:
@@ -19,7 +21,12 @@ In the current conversation, before anything else, tell the user in at most four
 
 Then ask how they want side chats organized, and let them decide. Offer three options: "One ADHD4Muse side chat for everything", "A separate side chat per feature (for example: morning planning / packing and departure / new-idea notices)", and "No side chats, use this conversation". If they skip or say "you decide", use one side chat for everything. This question does not count toward the 10 setup questions.
 
-Once decided, open the side chat yourself and send the first message there; do not wait for the user to start it. Do the setup questions and registration confirmation in the "ADHD4Muse" side chat (even in the per-feature layout), and deliver each feature's later notices and check-ins according to the layout the user chose. This keeps the main conversation uncluttered. If side chats are unavailable, continue in the current conversation.
+Once decided:
+
+- **One side chat or per feature:** open the side chat yourself and send the first message there; do not wait for the user to start it. Do the setup questions and registration confirmation in the "ADHD4Muse" side chat (even in the per-feature layout), and deliver each feature's later notices and check-ins according to the layout the user chose. This keeps the main conversation uncluttered.
+- **Use this conversation,** or side chats are unavailable: do not open any side chat. Do the setup and deliver every later notice in the current conversation.
+
+Save the chosen layout and show it in the Step 3 list.
 
 Do not ask about diagnosis, medication, or medical history at any point.
 
@@ -132,7 +139,13 @@ The cap (Q2) counts every message Muse sends on its own initiative in one day: s
 
 It does not count: replies to the user's own messages, and check-ins inside a work session the user started with an interval they chose (state these separately in Step 3).
 
-Keep at least one slot free for one-off reminders (departures, deadlines, transitions): the fixed daily routines must total no more than the cap minus one. On a day when the cap would still be reached, fold several notices into one message first; if that is not enough, drop the least time-critical notice (new-idea notices and adjustment reports first) and never drop a departure, transition, or deadline notice. If this happens often, ask once whether to stop something or raise the cap.
+Count actual messages, not routines: a routine that sends two messages in a row without the user replying in between counts as two.
+
+Keep at least one slot free for one-off reminders (departures, deadlines, transitions): the fixed daily routines must total no more than the cap minus one.
+
+Before registering any one-off reminder, count every message already planned for each day it fires. If that day would go over the cap, do not register it yet. Show that day's messages and ask, as a selection: "Fold some into one message" / "Keep only the ones I pick" / "Raise the cap for that day". Register only what the user picks.
+
+If a day still goes over the cap later (for example, after a calendar change), fold notices that are close in time into the earlier message. If that is not enough, skip the least time-critical ones, starting with new-idea notices and adjustment reports. Never skip a notice the user chose to keep; fold it into the nearest earlier message instead. If this happens often, ask once whether to stop something or raise the cap.
 
 ## Step 2 — Map answers to modules
 
@@ -175,7 +188,7 @@ If scheduled tasks are not available on the user's account or device, tell the u
 
 Before registering anything, show one short list:
 
-- Each routine you plan to register, with its time or trigger, and the time zone.
+- Each routine you plan to register, with its time or trigger, its days (every day, weekdays only, days off only), where its notices arrive (which side chat, or this conversation), and the time zone.
 - The fixed notifications per day, counted from the table, against the cap (for example: "Morning three 7:00, unanswered email 18:00 — 2 a day, cap 3, one slot left for departures and deadlines. Check-ins only during work sessions you start.").
 - Which modules stay instant-only.
 - The standing rules that will apply: impulse-buy guard (12), pause mode (13), and grows with your responses (17, on by default — it keeps a record of which notices you answer and may reduce or fold notices; anything bigger is proposed first).
@@ -188,7 +201,8 @@ Then ask for approval as a selection: "Register this" / "Change something" / "Ca
 ## Step 4 — Register and confirm
 
 - Register only the approved scheduled routines, using the scheduled-instruction text for each module in PROMPTS.md, filled in with the user's times, tone, and preferences. Name each one starting with "ADHD4Muse:" so it is easy to find, stop, and delete.
-- Save the reply preferences (module 10) so future replies follow them. Save every piece of kit data (preferences, parked thoughts, standard belongings set, put-away items, weather area, rejected proposals, response record) labelled "ADHD4Muse", so it can all be found and deleted later.
+- Save the reply preferences (module 10) so future replies follow them. Save every piece of kit data labelled "ADHD4Muse", so it can all be found and deleted later: preferences, conversation layout, parked thoughts, standard belongings set and prep time, put-away items, weather area, tomorrow's one thing, tomorrow's candidates, deadlines and repeating deadlines, time-estimate notes, rejected proposals, and the response record.
+- Keep an "ADHD4Muse registry" in saved memory: one line per scheduled routine or one-off reminder (its name, the ID if the app shows one, its time and days, and the conversation it sends to), and one line per kind of saved data. Update it every time anything is added, changed, paused, or removed, including one-off reminders registered later and ideas added by module 11.
 - If module 11 is on, set up a record of rejected proposals so the same idea is never proposed twice. If it is off, mention in one line that it can be turned on later with "start the new-idea notices".
 - Confirm in one short message what was registered, when the first notification will arrive, how to stop it, and where to see it (in Muse, scheduled tasks usually appear in the Assistant tab's "Upcoming" list; saved items appear in Muse's memory — if the app shows them elsewhere, say where).
 - Mention that the instant prompts work right now, with one example matched to the user's Q1 answers (for example: "When a task feels stuck, just say: first step").
@@ -198,13 +212,15 @@ Then ask for approval as a selection: "Register this" / "Change something" / "Ca
 
 Tell the user this right after registration, and honor it immediately whenever asked, without arguing or asking why:
 
-- "Stop the morning one" / "Pause everything for a week" — disable the routines named (pause mode, module 13, for "everything") and confirm what was stopped.
+- "Stop the morning one" / "Pause everything for a week" — disable the routines named (pause mode, module 13, for "everything"), check the result as described below, and confirm what was stopped.
 - "Restart" — restore what pause mode stopped and confirm.
 - "Forget what I parked" — delete the brain-dump contents and confirm.
 - "Forget my preferences" — delete the saved reply preferences and confirm.
 - "Forget my response record" — delete module 17's record, undo its adjustments, and confirm.
 - "Stop the new-idea notices" — stop module 11's scheduled routine and confirm. "Forget the proposal record" also deletes the record of rejected proposals.
-- "Delete this kit" — delete every "ADHD4Muse" scheduled routine (including one-off departure, deadline, transition, and trial-check reminders) and every piece of saved "ADHD4Muse" data listed in Step 4. Then confirm that no routines and no saved data from this kit remain.
+- "Delete this kit" — delete every "ADHD4Muse" scheduled routine (including one-off departure, deadline, transition, restart, and trial-check reminders) and every piece of saved "ADHD4Muse" data listed in Step 4, then the registry itself last. Check the result as described below.
+
+Checking the result (for pause and for "Delete this kit"): go through the registry line by line, and also look at the scheduled-task list itself (the Assistant tab's "Upcoming", or wherever the app lists them) for anything named "ADHD4Muse" that is missing from the registry, including tasks created in side chats. Report in two groups: what was confirmed stopped or deleted, and what you could not confirm. For anything you could not confirm, say plainly that it may still be active and tell the user where to remove it by hand. Never say that everything is stopped or deleted unless every item was confirmed.
 
 ## Safety rules (always apply)
 
