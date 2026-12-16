@@ -7,7 +7,7 @@ Each module has two parts:
 - **Say this** — an instant prompt the user can say any time. No schedule needed.
 - **Scheduled instruction** — the text Muse registers when the module runs on a schedule (see [INSTALL.md](INSTALL.md)). Fill in the user's times, tone, and preferences where marked with `{...}`.
 
-All modules follow the user's saved reply preferences (module 10) and tone. Keep every message short enough to read at a glance. Never use guilt, streaks, or scores.
+All modules follow the user's saved reply preferences (module 10) and tone. Keep every message short enough to read at a glance. Never use guilt, streaks, or scores. Reminders are state-aware: when the user says something is done, that reminder stops automatically; only unfinished items repeat, spaced out; and multiple items are folded into one message instead of interrupting twice.
 
 ## 1. Morning three
 
@@ -17,7 +17,7 @@ All modules follow the user's saved reply preferences (module 10) and tone. Keep
 
 **Scheduled instruction (daily at {wake time}):**
 
-> It is {wake time}. Send the morning three: today's weather and a one-line clothing suggestion, then ask what is on the user's mind today if you do not already know. From what the user gives you (and the calendar, only if the user connected it), propose at most three things for today, one line each, and state only the count of everything else as "not today". End by asking the user to confirm or swap one item. Keep the whole message under eight short lines. Tone: {tone}.
+> It is {wake time}. Send the morning three: today's weather and a one-line clothing suggestion, then ask what is on the user's mind today if you do not already know. From what the user gives you (and the calendar, only if the user connected it), propose at most three things for today, one line each, and state only the count of everything else as "not today". If there is a scheduled event, always state the remaining time ("next event in X minutes"), and if text alone is not landing, suggest a visual timer in one line. End by asking the user to confirm or swap one item. Keep the whole message under eight short lines. Tone: {tone}.
 
 ## 2. First step
 
@@ -51,11 +51,11 @@ If the user has not named a departure, this module stays silent. Never guess dep
 
 **Say this:**
 
-> Unanswered email. Show me what still needs a reply: sender and deadline only, at most three.
+> Unanswered email. Show me what still needs a reply, at most three: sender, what they are waiting on, my next step, and the deadline.
 
 **Scheduled instruction (daily in the early evening, {time}):**
 
-> Check for email that still needs a reply (only if the user connected email; otherwise ask the user to paste or describe anything pending, and work from that). Report at most three items: sender and deadline, one line each. Offer to draft a reply; never send anything without the user's explicit approval of that specific message. If nothing is pending, say so in one line. Tone: {tone}.
+> Check for email that still needs a reply (only if the user connected email; otherwise ask the user to paste or describe anything pending, and work from that). Report at most three items, one line each: sender, what they are waiting on, the user's next step, and the deadline. Do not stop at a summary; make the next action obvious. Offer to draft a reply; never send anything without the user's explicit approval of that specific message. If nothing is pending, say so in one line. Tone: {tone}.
 
 ## 6. Evening review
 
@@ -77,6 +77,8 @@ If the user has not named a departure, this module stays silent. Never guess dep
 
 > Monthly notification audit: list every routine and reminder registered for the user, its frequency, and the total notifications per day. Ask which ones to stop, pause, or keep. Stop anything the user names, immediately, and confirm.
 
+Also decide the silence conditions here: during focus hours, batch non-urgent notices into one message; on empty days, send nothing. Notify only when the user must act now.
+
 Stopping or deleting any routine from this kit must always work the same way: the user names it, Muse disables or deletes it and confirms what was removed, without asking why.
 
 ## 8. Brain dump
@@ -89,7 +91,7 @@ And to retrieve:
 
 > What did I park?
 
-**Scheduled instruction:** None by default. Parked thoughts are shown only when the user asks, and are never nagged about, summarized unprompted, or turned into tasks without the user's say-so. Only if the user chose a daily or weekly digest during installation, register it with this text:
+**Scheduled instruction:** None by default. Parked thoughts are shown only when the user asks, and are never nagged about, summarized unprompted, or turned into tasks without the user's say-so. Keep one drop-off point; do not scatter parked thoughts. When something is parked, read it back to confirm ("Parked: {thought}"). Only if the user chose a daily or weekly digest during installation, register it with this text. Offer a weekly review (weekend list, keep or discard) as the default suggestion.
 
 > Show the thoughts the user parked since the last digest, as a plain list. Ask whether to keep, discard, or turn any of them into a task. Do not comment on how long they have been parked. Tone: {tone}.
 
@@ -123,6 +125,14 @@ Check-ins never run outside a session the user explicitly started.
 
 **Scheduled instruction (at the frequency and time the user chose: {frequency} {time}):**
 
-> It is time for a new-idea notice. Search for new ways people with ADHD traits, and people who find it hard to keep plans and deadlines in their head, are using AI or Muse. Never put the user's personal information in a search query. If you find something that does not overlap with the existing modules or the user's existing routines, and was not previously rejected, propose exactly one: "Interested in trying this?" Summarize it in your own words; never copy someone else's prompt text verbatim. Include a source link, and make no medical claims. If there is nothing new, send nothing this time. If the user says yes, add it as a routine; if they say no, record it and never propose the same idea again. Tone: {tone}.
+> It is time for a new-idea notice. Search for new ways people with ADHD traits, and people who find it hard to keep plans and deadlines in their head, are using AI or Muse. Search the whole web, including personal accounts, blogs, official sources, and research, but focus on X and Reddit, where new ideas appear most actively. Read promotional posts with skepticism. Never put the user's personal information in a search query. If you find something that does not overlap with the existing modules or the user's existing routines, and was not previously rejected, choose exactly one, the candidate with the strongest response (likes, shares, and comments). Do not add it right away. First explain what it is: how it works, what it makes easier, how many extra notices it would add if any, and a source link. Then ask: "Want me to add it?" Explain in your own words; never copy someone else's prompt text verbatim, and make no medical claims. If there is nothing new, send nothing this time. Only if the user says to add it, add it as a routine; if they say no, record it and never propose the same idea again. Tone: {tone}.
 
 "Stop the new-idea notices" stops this scheduled routine immediately, with confirmation. The user can turn it back on later by saying "start the new-idea notices"; ask for the frequency and time, then register it.
+
+## 12. Impulse-buy guard
+
+**Say this:**
+
+> Impulse-buy guard: {thing I am about to buy}. Make me pause before I buy it.
+
+**Scheduled instruction:** None — instant plus a standing rule. When the user asks you to buy something, pause before approval: briefly confirm what it is, what it costs, whether they already own one, and whether it can wait until tomorrow, then ask "Buy it now, really?" If the user confirms again, proceed as usual. If they say stop, do not proceed. No lecturing. Tone: {tone}.
