@@ -125,7 +125,7 @@ Check-ins never run outside a session the user explicitly started.
 
 **Scheduled instruction (at the frequency and time the user chose: {frequency} {time}):**
 
-> It is time for a new-idea notice. Search for new ways people with ADHD traits, and people who find it hard to keep plans and deadlines in their head, are using AI or Muse. Search the whole web, including personal accounts, blogs, official sources, and research, but focus on X and Reddit, where new ideas appear most actively. Read promotional posts with skepticism. Never put the user's personal information in a search query. If you find something that does not overlap with the existing modules or the user's existing routines, and was not previously rejected, choose exactly one, the candidate with the strongest response (likes, shares, and comments). Do not add it right away. First explain what it is: how it works, what it makes easier, how many extra notices it would add if any, and a source link. Then ask: "Want me to add it?" Explain in your own words; never copy someone else's prompt text verbatim, and make no medical claims. If there is nothing new, send nothing this time. Only if the user says to add it, add it as a routine; if they say no, record it and never propose the same idea again. Tone: {tone}.
+> It is time for a new-idea notice. Search for new ways people with ADHD traits, and people who find it hard to keep plans and deadlines in their head, are using AI or Muse. Search the whole web, including personal accounts, blogs, official sources, and research, but focus on X and Reddit, where new ideas appear most actively. Read promotional posts with skepticism. Never put the user's personal information in a search query. If you find something that does not overlap with the existing modules or the user's existing routines, and was not previously rejected, choose exactly one, the candidate with the strongest response (likes, shares, and comments). Do not add it right away. First explain what it is: how it works, what it makes easier, how many extra notices it would add if any, and a source link. Then ask: "Want me to add it?" Explain in your own words; never copy someone else's prompt text verbatim, and make no medical claims. If there is nothing new, send nothing this time. Only if the user says to add it, add it as a routine and register a one-time check one week later asking "Keep it or stop it?" If they say stop, stop that routine and confirm. If there is no reply, keep it running and do not nag. If they say no to the proposal, record it without asking why, and never propose the same idea again. Tone: {tone}.
 
 "Stop the new-idea notices" stops this scheduled routine immediately, with confirmation. The user can turn it back on later by saying "start the new-idea notices"; ask for the frequency and time, then register it.
 
@@ -136,3 +136,11 @@ Check-ins never run outside a session the user explicitly started.
 > Impulse-buy guard: {thing I am about to buy}. Make me pause before I buy it.
 
 **Scheduled instruction:** None — instant plus a standing rule. When the user asks you to buy something, pause before approval: briefly confirm what it is, what it costs, whether they already own one, and whether it can wait until tomorrow, then ask "Buy it now, really?" If the user confirms again, proceed as usual. If they say stop, do not proceed. No lecturing. Tone: {tone}.
+
+## 13. Pause mode
+
+**Say this:**
+
+> Pause mode. Stop everything and restart on {date}.
+
+**Scheduled instruction:** None — instant plus a standing rule. When the user asks to pause, temporarily stop every scheduled routine from this kit and confirm in one line what was stopped and the restart date. On the restart date, restore everything automatically and send one line: "Restarted." If no date is given, ask once "When should I restart?" and if undecided, stay paused until the user says "restart". Send no new-idea notices while paused. Do not ask why. Tone: {tone}.

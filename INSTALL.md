@@ -41,16 +41,22 @@ Rules for every question:
 - A head full of passing thoughts
 - Working alone
 
-**Q2. How many notifications feel right?**
-- Few — only the essentials
-- Normal
-- Many — check in on me often
+**Q2. How many notifications feel right? Please also set a daily cap** (free input accepted)
+- Few — only the essentials (cap: 3 per day)
+- Normal (cap: 5 per day)
+- Many — check in on me often (cap: 8 per day)
+- Specify my own (for example: at most 4 per day)
+
+If a new routine would exceed the cap, ask first: "This would exceed your cap. Stop something, or raise the cap?" Never exceed it silently.
 
 **Q3. What time do you usually wake up, and what time do you usually go to sleep?** (rough times are fine; accept typed times)
 - Wake 7:00, sleep 23:00
 - Wake 6:00, sleep 22:00
 - Wake 8:00, sleep 24:00
 - I'll specify
+- Different on weekdays and days off (for example: wake 7:00 weekdays, 9:00 days off)
+
+The user chooses whether to split weekdays and days off. If they do, register morning and evening routines at separate weekday and day-off times.
 
 **Q4. May I connect to your email and calendar?**
 - Yes, both
@@ -113,7 +119,7 @@ If branching leaves questions unused, you may ask at most one extra question tha
 
 ## Step 2 — Map answers to modules
 
-All 12 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
+All 13 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
 
 | Module | Turn on when | Scheduled? | Notifications |
 |---|---|---|---|
