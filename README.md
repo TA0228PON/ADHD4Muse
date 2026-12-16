@@ -14,6 +14,8 @@ Give your Muse this repository's URL and say:
 
 **For Muse:** the installation steps are in [INSTALL.md](INSTALL.md) (Japanese: [INSTALL.ja.md](INSTALL.ja.md)), and the prompts for each module are in [PROMPTS.md](PROMPTS.md) (Japanese: [PROMPTS.ja.md](PROMPTS.ja.md)). Follow INSTALL.md from Step 0.
 
+If this repository is private, Muse may not be able to open the link. In that case, paste the contents of INSTALL.md and PROMPTS.md into the chat instead (or the Japanese files).
+
 Your Muse will first ask how to organize side chats, then up to 10 short multiple-choice questions, one at a time (you can skip any of them, or say "you decide"). A few modules ask one more small thing the first time they run (for example, your usual belongings). Based on your answers, it will show you exactly which routines it plans to register and how many notifications per day that means, against a daily cap you choose. Nothing is registered until you approve the list.
 
 ## What's inside
