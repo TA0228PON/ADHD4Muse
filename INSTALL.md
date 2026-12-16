@@ -63,7 +63,7 @@ See "The notification cap" below for what counts. If a new routine would exceed 
 - I'll specify
 - Different on weekdays and days off (for example: wake 7:00 weekdays, 9:00 days off)
 
-The user chooses whether to split weekdays and days off. If they do, register morning and evening routines at separate weekday and day-off times. Use the time zone of the user's device or account, and state it in the Step 3 list.
+The user chooses whether to split weekdays and days off. If they do, register morning and evening routines at separate weekday and day-off times. Routines tied to a working day (unanswered email, module 5; coming-home check, module 15) then run on weekdays only, unless the user says otherwise; show this in the Step 3 list so it can be changed. Use the time zone of the user's device or account, and state it in the Step 3 list.
 
 **Q4. May I connect to your email and calendar?**
 - Yes, both
