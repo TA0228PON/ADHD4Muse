@@ -1,6 +1,6 @@
 ADHD4Muse License
 
-Copyright (c) 2026 the ADHD4Muse author
+Copyright (c) 2026 TA0228PON
 
 This kit is provided for personal use.
 
@@ -13,9 +13,12 @@ You may not:
 - Redistribute this kit, in whole or in part, whether in its original form or in a modified form. This includes copying its files or text into another repository, package, article, or product, and offering it for download or sale.
 - Claim authorship of this kit or of a modified version of it.
 
+If this repository is made public on GitHub, GitHub's Terms of Service let other GitHub users view and fork it within GitHub. That is the only redistribution allowed, and it grants no other rights.
+
 No warranty and no support:
 - This kit is provided "as is", without warranty of any kind. The author is not liable for any claim, damage, or other liability arising from its use.
 - No support, maintenance, or responses to inquiries are provided.
+- This kit is an independent personal project and is not affiliated with or endorsed by Meta.
 - This kit does not diagnose or treat ADHD, does not claim to improve symptoms, and is not a substitute for medical care.
 
 ---
@@ -26,6 +29,8 @@ No warranty and no support:
 - このリポジトリへのリンクを貼って紹介・推薦するのは歓迎します。
 - 原文も改変版も、全部・一部の再配布はできません。別のリポジトリ、パッケージ、記事、商品へのファイルや文面の転載、ダウンロード提供、販売を含みます。
 - このキットやその改変版の作者を自称することはできません。
+- このリポジトリをGitHubで公開した場合、GitHubの利用規約により、GitHub上での閲覧とフォークはできます。許される再配布はそれだけで、それ以外の権利は与えません。
+- このキットは個人のプロジェクトで、Metaとは関係がなく、Metaの承認を受けたものでもありません。
 - 無保証です。利用によって生じたいかなる請求・損害・責任についても、作者は責任を負いません。
 - サポート、保守、問い合わせ対応は行いません。
 - このキットはADHDの診断や治療をするものではなく、症状の改善をうたうものでもありません。医療の代替ではありません。
