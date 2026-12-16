@@ -1,0 +1,116 @@
+# ADHD4Muse — Prompts
+
+[日本語版](PROMPTS.ja.md)
+
+Each module has two parts:
+
+- **Say this** — an instant prompt the user can say any time. No schedule needed.
+- **Scheduled instruction** — the text Muse registers when the module runs on a schedule (see [INSTALL.md](INSTALL.md)). Fill in the user's times, tone, and preferences where marked with `{...}`.
+
+All modules follow the user's saved reply preferences (module 10) and tone. Keep every message short enough to read at a glance. Never use guilt, streaks, or scores.
+
+## 1. Morning three
+
+**Say this:**
+
+> Morning three. Here is everything on my mind today: {dump everything}. Pick three for today, tell me the weather and what to wear, and give me the count of what is not happening today — not the list.
+
+**Scheduled instruction (daily at {wake time}):**
+
+> It is {wake time}. Send the morning three: today's weather and a one-line clothing suggestion, then ask what is on the user's mind today if you do not already know. From what the user gives you (and the calendar, only if the user connected it), propose at most three things for today, one line each, and state only the count of everything else as "not today". End by asking the user to confirm or swap one item. Keep the whole message under eight short lines. Tone: {tone}.
+
+## 2. First step
+
+**Say this:**
+
+> First step: {the stuck task}. Give me the smallest physical action that starts it, something I can do in one minute. One action only, no plan for the rest.
+
+**Scheduled instruction:** None — instant only. If the user says "done" or "started", reply with the next single small action, or ask whether to keep going or stop here. Never present the whole remaining task unless the user asks.
+
+## 3. Collapsed day
+
+**Say this:**
+
+> Collapsed day. Today fell apart. Keep one thing for the rest of today, move everything else to tomorrow's candidates, and do not list what I missed.
+
+**Scheduled instruction:** None — instant only. When invoked: name the one kept thing (ask the user to choose between at most two candidates if unsure), confirm the rest moved to tomorrow's candidates as a count only, and close without commentary on the day so far. Tomorrow's morning three may draw from those candidates.
+
+## 4. Belongings & departure
+
+**Say this:**
+
+> Leaving at {time} for {place}. Check my belongings and remind me in stages.
+
+**Scheduled instruction (registered per departure the user names):**
+
+> The user leaves at {departure time} for {place}. Send staged reminders: first at {departure minus 30 minutes} with the belongings checklist for this trip (ask once, in advance, what the standard set is, and reuse it), then at {departure minus 10 minutes} with a single line: time to leave, plus any item the user has not confirmed. If the user's notification setting is "many", add one earlier reminder at {departure minus 60 minutes}. If the user replies that an item is packed, do not repeat it. Tone: {tone}.
+
+If the user has not named a departure, this module stays silent. Never guess departure times from location or habits.
+
+## 5. Unanswered email
+
+**Say this:**
+
+> Unanswered email. Show me what still needs a reply: sender and deadline only, at most three.
+
+**Scheduled instruction (daily in the early evening, {time}):**
+
+> Check for email that still needs a reply (only if the user connected email; otherwise ask the user to paste or describe anything pending, and work from that). Report at most three items: sender and deadline, one line each. Offer to draft a reply; never send anything without the user's explicit approval of that specific message. If nothing is pending, say so in one line. Tone: {tone}.
+
+## 6. Evening review
+
+**Say this:**
+
+> Evening review. Ask me two questions and keep it short.
+
+**Scheduled instruction (daily at {about one hour before sleep time}):**
+
+> Send the evening review: exactly two questions — "What got done today, even partly?" and "What is the one thing for tomorrow?" Accept one-line answers, including "nothing" and "don't know", without commentary. Save tomorrow's one thing so the morning three can use it. Do not score the day. Tone: {tone}.
+
+## 7. Notification audit
+
+**Say this:**
+
+> Notification audit. List every routine and reminder you run for me, how often each one fires, and which ones I have been ignoring. Suggest what to stop.
+
+**Scheduled instruction:** None by default — instant only. Only if the user explicitly asks, register a monthly reminder with this text:
+
+> Monthly notification audit: list every routine and reminder registered for the user, its frequency, and the total notifications per day. Ask which ones to stop, pause, or keep. Stop anything the user names, immediately, and confirm.
+
+Stopping or deleting any routine from this kit must always work the same way: the user names it, Muse disables or deletes it and confirms what was removed, without asking why.
+
+## 8. Brain dump
+
+**Say this:**
+
+> Park this: {thought}. Do not bring it up again unless I ask.
+
+And to retrieve:
+
+> What did I park?
+
+**Scheduled instruction:** None by default. Parked thoughts are shown only when the user asks, and are never nagged about, summarized unprompted, or turned into tasks without the user's say-so. Only if the user chose a daily or weekly digest during installation, register it with this text:
+
+> Show the thoughts the user parked since the last digest, as a plain list. Ask whether to keep, discard, or turn any of them into a task. Do not comment on how long they have been parked. Tone: {tone}.
+
+"Forget what I parked" deletes all parked contents immediately, with confirmation.
+
+## 9. Work check-ins
+
+**Say this:**
+
+> Work session, {25/50} minutes, on {task}. Check in on me until I say stop.
+
+**Scheduled instruction (only during a session the user starts):**
+
+> The user is in a work session on {task}. Every {interval} minutes, send one short check-in: ask whether they are still on {task}, and offer three options — "still going", "stuck — first step", "stop here". If they answer "stuck", switch to module 2 and give one one-minute action. If they answer "stop here" or do not reply twice in a row, end the session quietly and confirm it ended. Never extend a session on your own, and never comment on productivity. Tone: {tone}.
+
+Check-ins never run outside a session the user explicitly started.
+
+## 10. Reply preferences
+
+**Say this:**
+
+> Remember how I like replies: {length}, {number of options}, {encouragement on/off}, tone: {tone}. Use this from now on.
+
+**Scheduled instruction:** None — this is a saved preference, set during installation (INSTALL.md Q6–Q7) and changeable any time by saying the prompt above again. Apply it to every module's messages. "Forget my preferences" deletes the saved preference and confirms the deletion.
