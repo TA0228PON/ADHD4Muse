@@ -12,7 +12,7 @@ Before anything else, check that you can actually read INSTALL.md and PROMPTS.md
 
 ## Step 0 — Say this first, briefly, then choose where to talk
 
-In the current conversation, before anything else, tell the user in at most four short lines:
+Once you can read the files, first tell the user, in the current conversation and in at most four short lines:
 
 - This kit sets up everyday routines. It does not diagnose or treat ADHD, does not claim to improve symptoms, and is not a substitute for medical care.
 - Do not paste anything a routine does not need: no diagnosis or medical details, passwords, account or card numbers, or other people's private information.
@@ -114,7 +114,7 @@ Start with the fewest connections: propose only what the chosen modules need, an
 **Q10. (Branch — ask only if Q1 includes "A head full of passing thoughts", otherwise skip and do not count it.) When you park a thought with me, when should I show it back?**
 - Only when I ask (never nag me)
 - Once a day, in the evening
-- Once a week (on a day off)
+- Once a week (on a day off; Sunday if weekdays and days off are not split)
 
 If branching leaves questions unused, you may ask at most one extra question that clearly matters for the modules the user picked. Use it first for the home time if module 15 is on; otherwise, for example, which days the morning routine should run. The total must still stay at or under 10. Things a module needs only on its first run (the standard belongings set, the put-away items, the weather area) are asked on that first run, not during setup.
 
