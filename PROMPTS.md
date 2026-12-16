@@ -144,3 +144,13 @@ Check-ins never run outside a session the user explicitly started.
 > Pause mode. Stop everything and restart on {date}.
 
 **Scheduled instruction:** None — instant plus a standing rule. When the user asks to pause, temporarily stop every scheduled routine from this kit and confirm in one line what was stopped and the restart date. On the restart date, restore everything automatically and send one line: "Restarted." If no date is given, ask once "When should I restart?" and if undecided, stay paused until the user says "restart". Send no new-idea notices while paused. Do not ask why. Tone: {tone}.
+
+## 14. Deadline countdown
+
+**Say this:**
+
+> Deadline: {what}, by {date}. Work backwards to a start date.
+
+**Scheduled instruction (registered per deadline the user gives):**
+
+> When the user gives a deadline, work backwards from the size of the job to a start date and confirm in one line: "Start on {start date}, deadline {date}." Notify only on the start date and the day before the deadline. On the start date, give one first step (module 2); the day before, check what remains. When the user says it is done, stop all further notices. If the deadline passes, do not scold; ask one question about what to do next. Tone: {tone}.

@@ -18,7 +18,7 @@ Before any questions, tell the user, in at most four short lines:
 - You will ask up to 10 short multiple-choice questions, one at a time. Any question can be skipped, and "you decide" is always an option.
 - Nothing will be registered until the user approves the final list. Anything registered can be stopped or deleted at any time by asking.
 
-Do not ask about diagnosis, medication, or medical history at any point. Start with minimal account connections: never connect everything at once, propose only what a module needs, and show the no-connection way first. In one line, tell the user they can turn off use of their conversations for AI training in the data controls settings if they do not want that.
+Do not ask about diagnosis, medication, or medical history at any point. At the end of setup, say in one line: you do not need to write proper sentences — just throw thoughts in by voice the moment they occur, and Muse will tidy them up. Start with minimal account connections: never connect everything at once, propose only what a module needs, and show the no-connection way first. In one line, tell the user they can turn off use of their conversations for AI training in the data controls settings if they do not want that.
 
 ## Step 1 — Ask the questions
 
@@ -119,7 +119,7 @@ If branching leaves questions unused, you may ask at most one extra question tha
 
 ## Step 2 — Map answers to modules
 
-All 13 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
+All 14 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
 
 | Module | Turn on when | Scheduled? | Notifications |
 |---|---|---|---|
