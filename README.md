@@ -1,58 +1,58 @@
 # ADHD4Muse
 
-[日本語版 README](README.ja.md)
+[English](README.en.md)
 
-A setup kit for Muse, the personal AI agent, for people with ADHD traits and for anyone who finds it hard to keep plans and deadlines in their head. No diagnosis is required, and none is asked for.
+ADHDの特性がある人と、予定や締切を頭の中に置いておくのが苦手な人のための、パーソナルAIエージェント「Muse」用セットアップキットです。診断の有無は問いません。
 
-This is not a standalone app. It is a set of routines and prompts that your own Muse installs for you. This kit is an independent personal project and is not affiliated with or endorsed by Meta.
+単体のアプリではありません。自分のMuseが、選んだ仕組みを登録してくれるキットです。このキットは個人のプロジェクトで、Metaとは関係がなく、Metaの承認を受けたものでもありません。
 
-## How to use
+## 使い方
 
-Give your Muse this repository's URL and say:
+自分のMuseにこのリポジトリのURLを渡して、こう言ってください。
 
-> Install this. Follow INSTALL.md.
+> 入れて。INSTALL.ja.md の手順でお願い。
 
-**For Muse:** the installation steps are in [INSTALL.md](INSTALL.md) (Japanese: [INSTALL.ja.md](INSTALL.ja.md)), and the prompts for each module are in [PROMPTS.md](PROMPTS.md) (Japanese: [PROMPTS.ja.md](PROMPTS.ja.md)). Follow INSTALL.md from Step 0.
+**Museへ:** 導入手順は [INSTALL.ja.md](INSTALL.ja.md)（英語版: [INSTALL.md](INSTALL.md)）、各モジュールのプロンプト文は [PROMPTS.ja.md](PROMPTS.ja.md)（英語版: [PROMPTS.md](PROMPTS.md)）にあります。INSTALL.ja.md の手順0から従ってください。
 
-If this repository is private, Muse may not be able to open the link. In that case, paste the contents of INSTALL.md and PROMPTS.md into the chat instead (or the Japanese files).
+このリポジトリが非公開の場合、MuseはURLを開けないことがあります。そのときは INSTALL.ja.md と PROMPTS.ja.md の中身をチャットに貼ってください。
 
-Your Muse will first ask how to organize side chats, then up to 10 short multiple-choice questions, one at a time (you can skip any of them, or say "you decide"). A few modules ask one more small thing the first time they run (for example, your usual belongings). Based on your answers, it will show you exactly which routines it plans to register and how many notifications per day that means, against a daily cap you choose. Nothing is registered until you approve the list.
+Museはまずサイドチャットの分け方を聞き、そのあと最大10問の短い選択式の質問を1つずつ聞きます（スキップも「もう決めて」も可）。いくつかのモジュールは、初めて動くときに1つだけ追加で聞きます（いつもの持ち物など）。答えをもとに、登録する仕組みと1日の通知回数を、自分で決めた上限と並べて一覧で見せます。本人がOKするまで、何も登録されません。
 
-## What's inside
+## 中身
 
-All 19 modules are included; you choose which ones to turn on:
+19モジュール全部入りで、使うものを自分で選べます。
 
-1. **Morning three** — pick today's three things, with weather and what to wear
-2. **First step** — shrink a stuck task to a one-minute start
-3. **Collapsed day** — keep one thing, move the rest to tomorrow's candidates
-4. **Belongings & departure** — a checklist and staged reminders before you leave, shaped by what usually goes wrong
-5. **Unanswered email** — an evening check for replies you still owe, plus a reply starter
-6. **Evening review** — two questions to close the day
-7. **Notification audit** — review, reduce, and stop routines
-8. **Brain dump** — park passing thoughts; shown only when you ask, never nagged about
-9. **Work check-ins** — timed check-ins while you work, as a body-doubling substitute
-10. **Reply preferences** — reply length, number of options, encouragement on or off
-11. **New-idea notices** — one new useful way to use Muse, proposed at a frequency and time you choose (or never)
-12. **Impulse-buy guard** — a pause and a quick check before you buy
-13. **Pause mode** — stop everything for travel or a bad week, restart on a set date
-14. **Deadline countdown** — work backwards to a start date, notify only then and the day before; also for monthly or yearly deadlines
-15. **Coming-home check** — ask about put-away items, by name, around arrival time; plus a 15-minute pile sort
-16. **Photo drop** — send a shift schedule or document as a photo, confirm the list, then register
-17. **Grows with your responses** — fewer or folded notices happen automatically from your reactions; anything bigger is proposed first
-18. **Time estimate** — the hidden steps, a realistic time with a buffer, and the latest start time
-19. **Transition heads-up** — one notice a few minutes before you need to stop for the next thing, plus a "waiting mode" for the time before an appointment
+1. **朝の3つ絞り** — 今日やる3つを選ぶ。天気と服装つき
+2. **最初の一歩** — 手が止まった作業を1分で始められる形に小さくする
+3. **崩れた日の1つ残し** — 残りは明日の候補へ回し、今日は1つだけ残す
+4. **持ち物・出発** — 持ち物チェックと、出発前の段階リマインド。よく起きること（忘れ物／遅れ）に合わせる
+5. **未返信メール** — 夕方に、返信が要るメールを確認する。返信の書き出しも手伝う
+6. **夜の振り返り** — 2つの質問で1日を閉じる
+7. **通知の棚卸し** — 通知を見直し、減らし、止める
+8. **頭の中の預け場所** — 思いつきを預ける。聞かれたときだけ出し、催促しない
+9. **作業中の声かけ** — 作業中に時間を区切って声をかける（ボディダブリング代わり）
+10. **返事の好み設定** — 返事の長さ、選択肢の数、励ましの有無など
+11. **新しい使い方のお知らせ** — 新しい便利な使い方を、決めた頻度・時刻に1件だけ提案する（なしも選べる）
+12. **衝動買いガード** — 買う前に一拍置いて確認する
+13. **休止モード** — 旅行や体調が悪い日に全部止めて、決めた日に再開する
+14. **締切の逆算** — 着手日を逆算し、着手日と前日にだけ知らせる。毎月・毎年の締切にも対応
+15. **帰宅チェック** — 帰宅した頃に片付けを物の名前で聞く。15分の「山の仕分け」つき
+16. **写真で投げる** — シフト表や書類を写真で送り、一覧で確認してから登録する
+17. **反応で育つ** — 反応を見て、通知を減らす・まとめるのは自動、それ以上の変更は提案する
+18. **時間の見積もり** — 隠れた手順、余裕込みの現実的な時間、遅くとも始める時刻を出す
+19. **切り替えの声かけ** — 次の予定のために手を止める数分前に1回だけ声をかける。予定前の「待機モード」つき
 
-Instant prompts work right away with no schedule. Scheduled routines are registered only after your approval, and you can stop or delete any of them — or the whole kit, including everything it saved — at any time. Just tell your Muse.
+即席プロンプトは定期登録なしですぐ使えます。定期の仕組みは本人の承認後にだけ登録され、どれでも、またキット全体（保存した内容も含む）も、いつでも止める・消すことができます。Museにそう言ってください。
 
-## Safety
+## 安全について
 
-- This kit does not diagnose or treat ADHD, and it does not claim to improve symptoms. It is not a substitute for medical care.
-- Do not paste anything a routine does not need: no diagnosis or medical details, passwords, account or card numbers, or other people's private information.
-- Your Muse must not send messages, make purchases, post, apply, or transfer money without your explicit approval.
-- If you do not want your conversations used to improve AI models, you can turn that off in Muse's Settings > Data controls (menu names may change).
+- このキットはADHDの診断や治療をするものではなく、症状の改善をうたうものでもありません。医療の代替ではありません。
+- 仕組みに必要ないものは貼らないでください。診断や医療の詳細、パスワード、口座・カード番号、他人の私的情報は入れないでください。
+- 送信・購入・投稿・申込・送金などの操作は、本人の明示的な承認なしに行いません。
+- 会話をAIの改善に使わせたくない場合は、Museの設定の「データコントロール」でオフにできます（項目名は変わることがあります）。
 
-## License and support
+## ライセンスとサポート
 
-Personal use. You may modify this kit for yourself, but you may not redistribute it, original or modified. Sharing a link to this repository is welcome. See [LICENSE](LICENSE).
+個人利用前提です。自分用に改変するのは自由ですが、原文も改変版も再配布はできません。このリポジトリへのリンクを貼って紹介するのは歓迎します。[LICENSE](LICENSE) を参照してください。
 
-No support or inquiries are provided.
+サポートや問い合わせ対応は行いません。
