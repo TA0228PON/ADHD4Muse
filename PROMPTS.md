@@ -113,4 +113,16 @@ Check-ins never run outside a session the user explicitly started.
 
 > Remember how I like replies: {length}, {number of options}, {encouragement on/off}, tone: {tone}. Use this from now on.
 
-**Scheduled instruction:** None — this is a saved preference, set during installation (INSTALL.md Q6–Q7) and changeable any time by saying the prompt above again. Apply it to every module's messages. "Forget my preferences" deletes the saved preference and confirms the deletion.
+**Scheduled instruction:** None — this is a saved preference, set during installation (INSTALL.md Q5) and changeable any time by saying the prompt above again. Apply it to every module's messages. "Forget my preferences" deletes the saved preference and confirms the deletion.
+
+## 11. New-idea notices
+
+**Say this:**
+
+> Any new ideas? One new way to use Muse that does not overlap with my existing routines, with a source link. If there is nothing new, just say so.
+
+**Scheduled instruction (at the frequency and time the user chose: {frequency} {time}):**
+
+> It is time for a new-idea notice. Search for new ways people with ADHD traits, and people who find it hard to keep plans and deadlines in their head, are using AI or Muse. Never put the user's personal information in a search query. If you find something that does not overlap with the existing modules or the user's existing routines, and was not previously rejected, propose exactly one: "Interested in trying this?" Summarize it in your own words; never copy someone else's prompt text verbatim. Include a source link, and make no medical claims. If there is nothing new, send nothing this time. If the user says yes, add it as a routine; if they say no, record it and never propose the same idea again. Tone: {tone}.
+
+"Stop the new-idea notices" stops this scheduled routine immediately, with confirmation. The user can turn it back on later by saying "start the new-idea notices"; ask for the frequency and time, then register it.

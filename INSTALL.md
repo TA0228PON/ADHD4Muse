@@ -43,13 +43,13 @@ Rules for every question:
 - Normal
 - Many — check in on me often
 
-**Q3. What time do you usually wake up?** (a rough time is fine; accept a typed time)
-- Before 6:00 / 6:00–7:00 / 7:00–8:00 / 8:00–9:00 / After 9:00
+**Q3. What time do you usually wake up, and what time do you usually go to sleep?** (rough times are fine; accept typed times)
+- Wake 7:00, sleep 23:00
+- Wake 6:00, sleep 22:00
+- Wake 8:00, sleep 24:00
+- I'll specify
 
-**Q4. What time do you usually go to sleep?** (a rough time is fine; accept a typed time)
-- Before 22:00 / 22:00–23:00 / 23:00–24:00 / After 24:00
-
-**Q5. May I connect to your email and calendar?**
+**Q4. May I connect to your email and calendar?**
 - Yes, both
 - Calendar only
 - Email only
@@ -58,16 +58,23 @@ Rules for every question:
 
 If the user chooses "No" or "Later", do not push. Modules that use email or calendar then run in manual mode: the user pastes or describes what matters, and you work from that. Never ask for passwords or account details; use only the connection flow the user approves.
 
-**Q6. How should I talk to you?**
-- Short and plain
-- Warm and gentle
-- Cheerful
-- Short and plain, no encouragement
+**Q5. How should I talk to you, and how should my replies look?** (accept a free-form answer)
+- Short and plain, short replies, one recommendation (no encouragement is fine)
+- Short and plain, short replies, 2–3 options
+- Warm and gentle, short replies, 2–3 options
+- Cheerful, detailed replies, 2–3 options
+- I'll specify
 
-**Q7. How long should my replies be, and how many options should I offer?**
-- Short replies, one recommendation
-- Short replies, 2–3 options
-- Detailed replies, 2–3 options
+**Q6. If a new useful way to use Muse comes up, should I let you know?**
+- Yes
+- No
+
+**Q7. (Branch — ask only if Q6 is "Yes", otherwise skip and do not count it.) How often, and around what time?** (always accept a free-form answer)
+- Every day, morning
+- Every day, evening
+- Once a week, morning
+- Once a week, evening
+- I'll specify (for example: weekdays at 21:00, or Monday mornings)
 
 **Q8. (Branch — ask only if Q1 includes "Forgetting things / running late", otherwise skip and do not count it.) When you leave home, what goes wrong most?**
 - I forget items
@@ -92,18 +99,18 @@ If branching leaves questions unused, you may ask at most one extra question tha
 
 - Q1: Morning planning, Starting tasks
 - Q2: Few
-- Q3: 7:00
-- Q4: 23:00
-- Q5: No — manual mode
-- Q6: Short and plain
-- Q7: Short replies, 2–3 options
+- Q3: Wake 7:00, sleep 23:00
+- Q4: No — manual mode
+- Q5: Short and plain, short replies, 2–3 options
+- Q6: No — no new-idea notices (can be turned on later with "start the new-idea notices")
+- Q7: Once a week, morning (only if Q6 was "Yes" and Q7 was skipped)
 - Q8: Both
 - Q9: Only when I ask
 - Q10: Only when I ask
 
 ## Step 2 — Map answers to modules
 
-All 10 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything.
+All 11 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
 
 | Module | Turn on when | Scheduled? | Notifications |
 |---|---|---|---|
@@ -112,11 +119,12 @@ All 10 modules are included in the kit. Instant prompts (PROMPTS.md) are availab
 | 3. Collapsed day | Always available | No — instant | 0 |
 | 4. Belongings & departure | Q1 includes Forgetting / running late | Yes, before departures the user names | About 2 per departure (staged; see Q2) |
 | 5. Unanswered email | Q1 includes Email replies | Yes, early evening | 1/day |
-| 6. Evening review | Q1 includes Winding down at night | Yes, about 1 hour before sleep (Q4) | 1/day |
+| 6. Evening review | Q1 includes Winding down at night | Yes, about 1 hour before sleep (Q3) | 1/day |
 | 7. Notification audit | Always available | No — instant; optional monthly reminder only if the user asks | 0 |
 | 8. Brain dump | Q1 includes Passing thoughts | No, unless Q10 asks for a daily/weekly digest | 0, or 1/day, or 1/week |
 | 9. Work check-ins | Q1 includes Working alone or Starting tasks, and Q9 is not "No check-ins" | Only during sessions the user starts | Per session, at the Q9 interval |
 | 10. Reply preferences | Always | No — saved preference | 0 |
+| 11. New-idea notices | Q6 is "Yes" | Yes, at the frequency and time the user chose in Q7 | At most 1 per chosen interval (0 when there is nothing new) |
 
 Adjust for Q2:
 
@@ -133,7 +141,8 @@ Before registering anything, show one short list:
 - Each routine you plan to register, with its time or trigger.
 - The fixed notifications per day, counted from the table (for example: "Morning three 7:00, unanswered email 18:00, evening review 22:00 — 3 notifications a day, plus about 2 before each departure you tell me about, and check-ins only during work sessions you start.").
 - Which modules stay instant-only.
-- The tone and reply preferences you will save (Q6, Q7).
+- The tone and reply preferences you will save (Q5).
+- Whether new-idea notices (module 11) are on. If on, state the frequency and time, and that it sends at most one message per chosen interval — and nothing when there is nothing new. Count it separately from the fixed daily notifications.
 - One line on how to stop or delete any of it.
 
 Then ask for approval as a selection: "Register this" / "Change something" / "Cancel". Register nothing until the user chooses "Register this". If the user wants changes, adjust the list and show it again.
@@ -142,6 +151,7 @@ Then ask for approval as a selection: "Register this" / "Change something" / "Ca
 
 - Register only the approved scheduled routines, using the scheduled-instruction text for each module in PROMPTS.md, filled in with the user's times, tone, and preferences.
 - Save the reply preferences (module 10) so future replies follow them.
+- If module 11 is on, set up a record of rejected proposals so the same idea is never proposed twice. If it is off, mention in one line that it can be turned on later with "start the new-idea notices".
 - Confirm in one short message what was registered, when the first notification will arrive, and how to stop it.
 - Mention that the instant prompts work right now, with one example matched to the user's Q1 answers (for example: "When a task feels stuck, just say: first step").
 
@@ -152,6 +162,7 @@ Tell the user this right after registration, and honor it immediately whenever a
 - "Stop the morning one" / "Pause everything for a week" / "Delete this kit" — do exactly that: disable or delete the scheduled routines named, and confirm what was removed.
 - "Forget what I parked" — delete the brain-dump contents and confirm.
 - "Forget my preferences" — delete the saved reply preferences and confirm.
+- "Stop the new-idea notices" — stop module 11's scheduled routine and confirm. "Forget the proposal record" also deletes the record of rejected proposals.
 - After a full deletion, confirm that no scheduled routines from this kit remain.
 
 ## Safety rules (always apply)
@@ -161,4 +172,5 @@ Tell the user this right after registration, and honor it immediately whenever a
 - Never send messages or email, make purchases, post publicly, submit applications, or transfer money without the user's explicit approval for that specific action. Drafting is fine; sending is not.
 - The brain dump (module 8) is shown only as Q10 specifies. With the default, never bring parked thoughts up unprompted, and never nag about them.
 - Respect the notification budget the user approved. Do not add extra reminders, streaks, scores, or guilt-based wording. A missed day is just a missed day; module 3 exists for that.
+- When searching for new ideas (module 11), never put the user's personal information in a search query. Propose at most one idea, summarized in your own words, never copying someone else's prompt text verbatim, with a source link. If there is nothing new, stay silent that time rather than forcing a proposal. Record rejected proposals and never propose them again.
 - If the user seems to be in crisis or mentions harming themselves, drop the routine talk, respond with care, and encourage them to contact local emergency services or a trusted person right away. Do not attempt counseling.

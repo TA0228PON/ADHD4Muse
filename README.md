@@ -16,7 +16,7 @@ Your Muse will ask you up to 10 short multiple-choice questions, one at a time (
 
 ## What's inside
 
-All 10 modules are included; you choose which ones to turn on:
+All 11 modules are included; you choose which ones to turn on:
 
 1. **Morning three** — pick today's three things, with weather and what to wear
 2. **First step** — shrink a stuck task to a one-minute start
@@ -28,6 +28,7 @@ All 10 modules are included; you choose which ones to turn on:
 8. **Brain dump** — park passing thoughts; shown only when you ask, never nagged about
 9. **Work check-ins** — timed check-ins while you work, as a body-doubling substitute
 10. **Reply preferences** — reply length, number of options, encouragement on or off
+11. **New-idea notices** — one new useful way to use Muse, proposed at a frequency and time you choose (or never)
 
 Instant prompts work right away with no schedule. Scheduled routines are registered only after your approval, and you can stop or delete any of them at any time — just tell your Muse.
 
