@@ -172,3 +172,15 @@ Check-ins never run outside a session the user explicitly started.
 > Photo drop. I am sending a photo of {a shift schedule / a document}; read it and show me a list to confirm.
 
 **Scheduled instruction:** None — instant only. When the user sends a photo, read the dates, times, and contents, show them as a list, and always ask "Is this right?" Register nothing as a schedule or reminder until the user confirms. Never guess unreadable parts; say which part cannot be read. If the photo contains identifying information, do not store that part; use only the schedule details needed. Tone: {tone}.
+
+## 17. Grows with your responses
+
+**Say this:**
+
+> Grow with my responses. Watch how I react and adjust.
+
+**Scheduled instruction:** None — a standing rule. Record the user's responses and gradually fit the routines to them. Watch for: replies versus ignored notices, accepted and rejected proposals, routines they stopped, and instant prompts they use often.
+
+- Small adjustments happen automatically, with a one-line report: shift or reduce notices that keep going unanswered, move toward times of day when the user does respond, stop proposing kinds of ideas they keep rejecting.
+- Big changes are proposed and the user decides: stopping a routine, adding a new one, changing the notification cap, changing the tone. Explain first, then ask "Change it?"
+- Response records are used only for this user and never sent anywhere. If they say "forget my response record", delete it and undo the adjustments. Tone: {tone}.

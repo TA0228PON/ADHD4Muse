@@ -121,7 +121,7 @@ If branching leaves questions unused, you may ask at most one extra question tha
 
 ## Step 2 — Map answers to modules
 
-All 16 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
+All 17 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
 
 | Module | Turn on when | Scheduled? | Notifications |
 |---|---|---|---|
@@ -141,6 +141,7 @@ All 16 modules are included in the kit. Instant prompts (PROMPTS.md) are availab
 | 14. Deadline countdown | Always available | Yes, per deadline the user gives | 2 per deadline (start date and day before) |
 | 15. Coming-home check | Q1 includes Putting things away after coming home | Yes, around home time (ask during setup) | 1/day |
 | 16. Photo drop | Q1 includes Reading documents and shift schedules, or suggested and accepted | No — instant | 0 |
+| 17. Grows with your responses | On by default (explain it in the Step 3 list; remove it if the user says so) | No — standing rule | 0 (adjustment reports only) |
 
 Adjust for Q2:
 
