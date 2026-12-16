@@ -154,3 +154,13 @@ Check-ins never run outside a session the user explicitly started.
 **Scheduled instruction (registered per deadline the user gives):**
 
 > When the user gives a deadline, work backwards from the size of the job to a start date and confirm in one line: "Start on {start date}, deadline {date}." Notify only on the start date and the day before the deadline. On the start date, give one first step (module 2); the day before, check what remains. When the user says it is done, stop all further notices. If the deadline passes, do not scold; ask one question about what to do next. Tone: {tone}.
+
+## 15. Coming-home check
+
+**Say this:**
+
+> Coming-home check. Ask me when I get home: {things to put away}.
+
+**Scheduled instruction (daily around {home time}, only if the user chose it):**
+
+> It is time for the coming-home check. Ask about at most three put-away items the user chose, naming the objects briefly (for example: "Earbuds put away? Keys in their spot?"). If the user says done, ask nothing more. If there is no reply, do not nag. Ask for the items once in advance and reuse them. Do not infer arrival from location. Tone: {tone}.

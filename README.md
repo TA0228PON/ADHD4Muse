@@ -16,7 +16,7 @@ Your Muse will ask you up to 10 short multiple-choice questions, one at a time (
 
 ## What's inside
 
-All 14 modules are included; you choose which ones to turn on:
+All 15 modules are included; you choose which ones to turn on:
 
 1. **Morning three** — pick today's three things, with weather and what to wear
 2. **First step** — shrink a stuck task to a one-minute start
@@ -32,6 +32,7 @@ All 14 modules are included; you choose which ones to turn on:
 12. **Impulse-buy guard** — a pause and a quick check before you buy
 13. **Pause mode** — stop everything for travel or a bad week, restart on a set date
 14. **Deadline countdown** — work backwards to a start date, notify only then and the day before
+15. **Coming-home check** — ask about put-away items, by name, around arrival time
 
 Instant prompts work right away with no schedule. Scheduled routines are registered only after your approval, and you can stop or delete any of them at any time — just tell your Muse.
 

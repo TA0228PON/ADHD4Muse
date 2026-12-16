@@ -40,6 +40,7 @@ Rules for every question:
 - Winding down at night
 - A head full of passing thoughts
 - Working alone
+- Putting things away after coming home
 
 **Q2. How many notifications feel right? Please also set a daily cap** (free input accepted)
 - Few — only the essentials (cap: 3 per day)
@@ -119,7 +120,7 @@ If branching leaves questions unused, you may ask at most one extra question tha
 
 ## Step 2 — Map answers to modules
 
-All 14 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
+All 15 modules are included in the kit. Instant prompts (PROMPTS.md) are available to everyone immediately, with no schedule and no registration. Scheduled routines are only for the modules the user's answers point to — or all of them, if the user explicitly asks for everything — except module 11, which turns on only if Q6 is "Yes", even then.
 
 | Module | Turn on when | Scheduled? | Notifications |
 |---|---|---|---|
@@ -134,6 +135,10 @@ All 14 modules are included in the kit. Instant prompts (PROMPTS.md) are availab
 | 9. Work check-ins | Q1 includes Working alone or Starting tasks, and Q9 is not "No check-ins" | Only during sessions the user starts | Per session, at the Q9 interval |
 | 10. Reply preferences | Always | No — saved preference | 0 |
 | 11. New-idea notices | Q6 is "Yes" | Yes, at the frequency and time the user chose in Q7 | At most 1 per chosen interval (0 when there is nothing new) |
+| 12. Impulse-buy guard | Always available | No — instant plus standing rule | 0 |
+| 13. Pause mode | Always available | No — instant plus standing rule | 0 |
+| 14. Deadline countdown | Always available | Yes, per deadline the user gives | 2 per deadline (start date and day before) |
+| 15. Coming-home check | Q1 includes Putting things away after coming home | Yes, around home time (ask during setup) | 1/day |
 
 Adjust for Q2:
 
